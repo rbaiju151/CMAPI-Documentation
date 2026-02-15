@@ -1,0 +1,6 @@
+<map id="SimControl" name="SimControl">
+<area shape="rect" id="node1" title="SimControl provides the basic interface to a CarMaker simulation process." alt="" coords="123,5,210,32"/>
+<area shape="rect" id="node2" href="$classcmapi_1_1SimControlBatch.html" title="A SimControl implementation without the requirement of an APO connection." alt="" coords="27,80,149,107"/>
+<area shape="rect" id="node4" href="$classcmapi_1_1SimControlInteractive.html" title="A SimControl implementation using a background ApoConnection to communicate with the simulation progr..." alt="" coords="173,80,321,107"/>
+<area shape="rect" id="node3" href="$classcmapi_1_1SimControlBatchCM4SL.html" title="A SimControl implementation used to control the CarMaker for Simulink simulation platform." alt="" coords="5,155,171,181"/>
+</map>

@@ -1,0 +1,4 @@
+<map id="InvalidStateError" name="InvalidStateError">
+<area shape="rect" id="node1" title="Indicates that a method of a stateful object was called in the wrong object state." alt="" coords="5,80,124,107"/>
+<area shape="rect" id="node2" title=" " alt="" coords="39,5,90,32"/>
+</map>

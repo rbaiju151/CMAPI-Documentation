@@ -1,0 +1,287 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.2" width="297mm" height="210mm" viewBox="0 0 29700 21000" preserveAspectRatio="xMidYMid" fill-rule="evenodd" clip-path="url(#presentation_clip_path)" stroke-width="28.222" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg" xmlns:ooo="http://xml.openoffice.org/svg/export" xmlns:xlink="http://www.w3.org/1999/xlink" xml:space="preserve">
+ <defs class="ClipPathGroup">
+  <clipPath id="presentation_clip_path" clipPathUnits="userSpaceOnUse">
+   <rect x="0" y="0" width="29700" height="21000"/>
+  </clipPath>
+ </defs>
+ <defs class="TextShapeIndex">
+  <g ooo:slide="id1" ooo:id-list="id3 id4 id5 id6 id7 id8 id9 id10 id11 id12 id13 id14 id15 id16 id17 id18 id19 id20 id21 id22 id23 id24 id25 id26 id27 id28 id29 id30 id31 id32 id33 id34"/>
+ </defs>
+ <defs class="EmbeddedBulletChars">
+  <g id="bullet-char-template(57356)" transform="scale(0.00048828125,-0.00048828125)">
+   <path d="M 580,1141 L 1163,571 580,0 -4,571 580,1141 Z"/>
+  </g>
+  <g id="bullet-char-template(57354)" transform="scale(0.00048828125,-0.00048828125)">
+   <path d="M 8,1128 L 1137,1128 1137,0 8,0 8,1128 Z"/>
+  </g>
+  <g id="bullet-char-template(10146)" transform="scale(0.00048828125,-0.00048828125)">
+   <path d="M 174,0 L 602,739 174,1481 1456,739 174,0 Z M 1358,739 L 309,1346 659,739 1358,739 Z"/>
+  </g>
+  <g id="bullet-char-template(10132)" transform="scale(0.00048828125,-0.00048828125)">
+   <path d="M 2015,739 L 1276,0 717,0 1260,543 174,543 174,936 1260,936 717,1481 1274,1481 2015,739 Z"/>
+  </g>
+  <g id="bullet-char-template(10007)" transform="scale(0.00048828125,-0.00048828125)">
+   <path d="M 0,-2 C -7,14 -16,27 -25,37 L 356,567 C 262,823 215,952 215,954 215,979 228,992 255,992 264,992 276,990 289,987 310,991 331,999 354,1012 L 381,999 492,748 772,1049 836,1024 860,1049 C 881,1039 901,1025 922,1006 886,937 835,863 770,784 769,783 710,716 594,584 L 774,223 C 774,196 753,168 711,139 L 727,119 C 717,90 699,76 672,76 641,76 570,178 457,381 L 164,-76 C 142,-110 111,-127 72,-127 30,-127 9,-110 8,-76 1,-67 -2,-52 -2,-32 -2,-23 -1,-13 0,-2 Z"/>
+  </g>
+  <g id="bullet-char-template(10004)" transform="scale(0.00048828125,-0.00048828125)">
+   <path d="M 285,-33 C 182,-33 111,30 74,156 52,228 41,333 41,471 41,549 55,616 82,672 116,743 169,778 240,778 293,778 328,747 346,684 L 369,508 C 377,444 397,411 428,410 L 1163,1116 C 1174,1127 1196,1133 1229,1133 1271,1133 1292,1118 1292,1087 L 1292,965 C 1292,929 1282,901 1262,881 L 442,47 C 390,-6 338,-33 285,-33 Z"/>
+  </g>
+  <g id="bullet-char-template(9679)" transform="scale(0.00048828125,-0.00048828125)">
+   <path d="M 813,0 C 632,0 489,54 383,161 276,268 223,411 223,592 223,773 276,916 383,1023 489,1130 632,1184 813,1184 992,1184 1136,1130 1245,1023 1353,916 1407,772 1407,592 1407,412 1353,268 1245,161 1136,54 992,0 813,0 Z"/>
+  </g>
+  <g id="bullet-char-template(8226)" transform="scale(0.00048828125,-0.00048828125)">
+   <path d="M 346,457 C 273,457 209,483 155,535 101,586 74,649 74,723 74,796 101,859 155,911 209,963 273,989 346,989 419,989 480,963 531,910 582,859 608,796 608,723 608,648 583,586 532,535 482,483 420,457 346,457 Z"/>
+  </g>
+  <g id="bullet-char-template(8211)" transform="scale(0.00048828125,-0.00048828125)">
+   <path d="M -4,459 L 1135,459 1135,606 -4,606 -4,459 Z"/>
+  </g>
+ </defs>
+ <defs class="TextEmbeddedBitmaps"/>
+ <g>
+  <g id="id2" class="Master_Slide">
+   <g id="bg-id2" class="Background"/>
+   <g id="bo-id2" class="BackgroundObjects"/>
+  </g>
+ </g>
+ <g class="SlideGroup">
+  <g>
+   <g id="id1" class="Slide" clip-path="url(#presentation_clip_path)">
+    <g class="Page">
+     <g class="com.sun.star.drawing.TextShape">
+      <g id="id3">
+       <path fill="none" stroke="rgb(0,0,0)" stroke-width="50" d="M 2559,5637 L 1227,5637 1227,4625 3891,4625 3891,5637 2559,5637 Z"/>
+       <text class="TextShape"><tspan class="TextParagraph" font-family="Arial, sans-serif" font-size="635px" font-weight="400"><tspan class="TextPosition" x="1502" y="5351"><tspan fill="rgb(0,0,0)" stroke="none">runtime</tspan></tspan></tspan></text>
+      </g>
+     </g>
+     <g class="com.sun.star.drawing.TextShape">
+      <g id="id4">
+       <path fill="none" stroke="rgb(0,0,0)" stroke-width="50" d="M 6564,5649 L 4427,5649 4427,4637 8700,4637 8700,5649 6564,5649 Z"/>
+       <text class="TextShape"><tspan class="TextParagraph" font-family="Arial, sans-serif" font-size="635px" font-weight="400"><tspan class="TextPosition" x="4702" y="5363"><tspan fill="rgb(0,0,0)" stroke="none">runtimepolicy</tspan></tspan></tspan></text>
+      </g>
+     </g>
+     <g class="com.sun.star.drawing.TextShape">
+      <g id="id5">
+       <path fill="none" stroke="rgb(0,0,0)" stroke-width="50" d="M 2474,3512 L 1247,3512 1247,2500 3700,2500 3700,3512 2474,3512 Z"/>
+       <text class="TextShape"><tspan class="TextParagraph" font-family="Arial, sans-serif" font-size="635px" font-weight="400"><tspan class="TextPosition" x="1522" y="3226"><tspan fill="rgb(0,0,0)" stroke="none">project</tspan></tspan></tspan></text>
+      </g>
+     </g>
+     <g class="com.sun.star.drawing.TextShape">
+      <g id="id6">
+       <path fill="none" stroke="rgb(0,0,0)" stroke-width="50" d="M 5258,3512 L 4400,3512 4400,2500 6116,2500 6116,3512 5258,3512 Z"/>
+       <text class="TextShape"><tspan class="TextParagraph" font-family="Arial, sans-serif" font-size="635px" font-weight="400"><tspan class="TextPosition" x="4675" y="3226"><tspan fill="rgb(0,0,0)" stroke="none">task</tspan></tspan></tspan></text>
+      </g>
+     </g>
+     <g class="com.sun.star.drawing.TextShape">
+      <g id="id7">
+       <path fill="none" stroke="rgb(0,0,0)" stroke-width="50" d="M 2672,7725 L 1200,7725 1200,6713 4144,6713 4144,7725 2672,7725 Z"/>
+       <text class="TextShape"><tspan class="TextParagraph" font-family="Arial, sans-serif" font-size="635px" font-weight="400"><tspan class="TextPosition" x="1475" y="7439"><tspan fill="rgb(0,0,0)" stroke="none">variation</tspan></tspan></tspan></text>
+      </g>
+     </g>
+     <g class="Group">
+      <g class="com.sun.star.drawing.TextShape">
+       <g id="id8">
+        <path fill="none" stroke="rgb(0,0,0)" stroke-width="50" d="M 20694,11712 L 18974,11712 18974,10700 22413,10700 22413,11712 20694,11712 Z"/>
+        <text class="TextShape"><tspan class="TextParagraph" font-family="Arial, sans-serif" font-size="635px" font-weight="400"><tspan class="TextPosition" x="19249" y="11426"><tspan fill="rgb(0,0,0)" stroke="none">simcontrol</tspan></tspan></tspan></text>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.TextShape">
+       <g id="id9">
+        <path fill="none" stroke="rgb(0,0,0)" stroke-width="50" d="M 16695,13400 L 14200,13400 14200,12388 19189,12388 19189,13400 16695,13400 Z"/>
+        <text class="TextShape"><tspan class="TextParagraph" font-family="Arial, sans-serif" font-size="635px" font-weight="400"><tspan class="TextPosition" x="14475" y="13114"><tspan fill="rgb(0,0,0)" stroke="none">simcontrolbatch</tspan></tspan></tspan></text>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.TextShape">
+       <g id="id10">
+        <path fill="none" stroke="rgb(0,0,0)" stroke-width="50" d="M 24737,13400 L 21574,13400 21574,12388 27900,12388 27900,13400 24737,13400 Z"/>
+        <text class="TextShape"><tspan class="TextParagraph" font-family="Arial, sans-serif" font-size="635px" font-weight="400"><tspan class="TextPosition" x="21849" y="13114"><tspan fill="rgb(0,0,0)" stroke="none">simcontrolinteractive</tspan></tspan></tspan></text>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.ConnectorShape">
+       <g id="id11">
+        <path fill="none" stroke="rgb(0,0,0)" stroke-width="50" d="M 20693,11712 L 20693,11900 16694,12076 16694,12388"/>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.ConnectorShape">
+       <g id="id12">
+        <path fill="none" stroke="rgb(0,0,0)" stroke-width="50" d="M 20693,11712 L 20693,11900 24737,12088 24737,12388"/>
+       </g>
+      </g>
+     </g>
+     <g class="Group">
+      <g class="com.sun.star.drawing.TextShape">
+       <g id="id13">
+        <path fill="none" stroke="rgb(0,0,0)" stroke-width="50" d="M 2597,13400 L 1000,13400 1000,12388 4194,12388 4194,13400 2597,13400 Z"/>
+        <text class="TextShape"><tspan class="TextParagraph" font-family="Arial, sans-serif" font-size="635px" font-weight="400"><tspan class="TextPosition" x="1275" y="13114"><tspan fill="rgb(0,0,0)" stroke="none">carmaker</tspan></tspan></tspan></text>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.TextShape">
+       <g id="id14">
+        <path fill="none" stroke="rgb(0,0,0)" stroke-width="50" d="M 6688,11700 L 4900,11700 4900,10688 8475,10688 8475,11700 6688,11700 Z"/>
+        <text class="TextShape"><tspan class="TextParagraph" font-family="Arial, sans-serif" font-size="635px" font-weight="400"><tspan class="TextPosition" x="5175" y="11414"><tspan fill="rgb(0,0,0)" stroke="none">application</tspan></tspan></tspan></text>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.TextShape">
+       <g id="id15">
+        <path fill="none" stroke="rgb(0,0,0)" stroke-width="50" d="M 10681,13388 L 9262,13388 9262,12376 12100,12376 12100,13388 10681,13388 Z"/>
+        <text class="TextShape"><tspan class="TextParagraph" font-family="Arial, sans-serif" font-size="635px" font-weight="400"><tspan class="TextPosition" x="9537" y="13102"><tspan fill="rgb(0,0,0)" stroke="none">simulink</tspan></tspan></tspan></text>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.TextShape">
+       <g id="id16">
+        <path fill="none" stroke="rgb(0,0,0)" stroke-width="50" d="M 6698,13388 L 5577,13388 5577,12376 7818,12376 7818,13388 6698,13388 Z"/>
+        <text class="TextShape"><tspan class="TextParagraph" font-family="Arial, sans-serif" font-size="635px" font-weight="400"><tspan class="TextPosition" x="5852" y="13102"><tspan fill="rgb(0,0,0)" stroke="none">movie</tspan></tspan></tspan></text>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.ConnectorShape">
+       <g id="id17">
+        <path fill="none" stroke="rgb(0,0,0)" stroke-width="50" d="M 6687,11700 L 6687,11888 2597,12088 2597,12388"/>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.ConnectorShape">
+       <g id="id18">
+        <path fill="none" stroke="rgb(0,0,0)" stroke-width="50" d="M 10681,12376 L 10681,12076 6687,11888 6687,11700"/>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.ConnectorShape">
+       <g id="id19">
+        <path fill="none" stroke="rgb(0,0,0)" stroke-width="50" d="M 6687,11700 L 6697,12376"/>
+       </g>
+      </g>
+     </g>
+     <g class="com.sun.star.drawing.TextShape">
+      <g id="id20">
+       <path fill="none" stroke="rgb(0,0,0)" stroke-width="50" d="M 6911,7737 L 4400,7737 4400,6725 9422,6725 9422,7737 6911,7737 Z"/>
+       <text class="TextShape"><tspan class="TextParagraph" font-family="Arial, sans-serif" font-size="635px" font-weight="400"><tspan class="TextPosition" x="4675" y="7451"><tspan fill="rgb(0,0,0)" stroke="none">outputquantities</tspan></tspan></tspan></text>
+      </g>
+     </g>
+     <g class="com.sun.star.drawing.TextShape">
+      <g id="id21">
+       <path fill="none" stroke="rgb(255,51,51)" stroke-width="50" d="M 14627,16900 L 13612,16900 13612,15888 15641,15888 15641,16900 14627,16900 Z"/>
+       <text class="TextShape"><tspan class="TextParagraph" font-family="Arial, sans-serif" font-size="635px" font-weight="400"><tspan class="TextPosition" x="13887" y="16614"><tspan fill="rgb(0,0,0)" stroke="none">simio</tspan></tspan></tspan></text>
+      </g>
+     </g>
+     <g class="com.sun.star.drawing.TextShape">
+      <g id="id22">
+       <path fill="none" stroke="rgb(255,51,51)" stroke-width="50" d="M 9471,16812 L 7700,16812 7700,15800 11241,15800 11241,16812 9471,16812 Z"/>
+       <text class="TextShape"><tspan class="TextParagraph" font-family="Arial, sans-serif" font-size="635px" font-weight="400"><tspan class="TextPosition" x="7975" y="16526"><tspan fill="rgb(0,0,0)" stroke="none">sessionlog</tspan></tspan></tspan></text>
+      </g>
+     </g>
+     <g class="com.sun.star.drawing.TextShape">
+      <g id="id23">
+       <text class="TextShape"><tspan class="TextParagraph" font-family="Arial, sans-serif" font-size="635px" font-weight="700"><tspan class="TextPosition" x="12950" y="939"><tspan fill="rgb(0,0,0)" stroke="none">Namespaces</tspan></tspan></tspan></text>
+      </g>
+     </g>
+     <g class="com.sun.star.drawing.TextShape">
+      <g id="id24">
+       <text class="TextShape"><tspan class="TextParagraph" font-family="Arial, sans-serif" font-size="635px" font-weight="400"><tspan class="TextPosition" x="12250" y="3201"><tspan fill="rgb(0,0,0)" stroke="none">Always needed</tspan></tspan></tspan></text>
+      </g>
+     </g>
+     <g class="com.sun.star.drawing.CustomShape">
+      <g id="id25">
+       <path fill="none" stroke="rgb(0,0,0)" stroke-width="60" d="M 1000,6425 L 9725,6425 9725,7073 10915,7073 10915,6844 11901,7225 10915,7606 10915,7377 9725,7377 9725,8025 1000,8025 1000,6425 Z"/>
+      </g>
+     </g>
+     <g class="com.sun.star.drawing.TextShape">
+      <g id="id26">
+       <text class="TextShape"><tspan class="TextParagraph" font-family="Arial, sans-serif" font-size="635px" font-weight="400"><tspan class="TextPosition" x="12150" y="7439"><tspan fill="rgb(0,0,0)" stroke="none">Simulation settings</tspan></tspan></tspan></text>
+      </g>
+     </g>
+     <g class="com.sun.star.drawing.CustomShape">
+      <g id="id27">
+       <path fill="none" stroke="rgb(0,0,0)" stroke-width="60" d="M 1000,4325 L 9005,4325 9005,4973 10915,4973 10915,4744 11901,5125 10915,5506 10915,5277 9005,5277 9005,5925 1000,5925 1000,4325 Z"/>
+      </g>
+     </g>
+     <g class="com.sun.star.drawing.TextShape">
+      <g id="id28">
+       <text class="TextShape"><tspan class="TextParagraph" font-family="Arial, sans-serif" font-size="635px" font-weight="400"><tspan class="TextPosition" x="12150" y="5339"><tspan fill="rgb(0,0,0)" stroke="none">Recommended to set up a simulation</tspan></tspan></tspan></text>
+      </g>
+     </g>
+     <g class="com.sun.star.drawing.LineShape">
+      <g id="id29">
+       <path fill="none" stroke="rgb(0,0,0)" stroke-width="50" d="M 1000,8700 L 1508,8700"/>
+       <path fill="none" stroke="rgb(0,0,0)" stroke-width="50" d="M 2016,8699 L 2524,8699"/>
+       <path fill="none" stroke="rgb(0,0,0)" stroke-width="50" d="M 3032,8698 L 3540,8698"/>
+       <path fill="none" stroke="rgb(0,0,0)" stroke-width="50" d="M 4048,8697 L 4556,8697"/>
+       <path fill="none" stroke="rgb(0,0,0)" stroke-width="50" d="M 5064,8696 L 5572,8696"/>
+       <path fill="none" stroke="rgb(0,0,0)" stroke-width="50" d="M 6080,8695 L 6588,8695"/>
+       <path fill="none" stroke="rgb(0,0,0)" stroke-width="50" d="M 7096,8694 L 7604,8694"/>
+       <path fill="none" stroke="rgb(0,0,0)" stroke-width="50" d="M 8112,8693 L 8620,8693"/>
+       <path fill="none" stroke="rgb(0,0,0)" stroke-width="50" d="M 9128,8692 L 9636,8692"/>
+       <path fill="none" stroke="rgb(0,0,0)" stroke-width="50" d="M 10144,8692 L 10652,8691"/>
+       <path fill="none" stroke="rgb(0,0,0)" stroke-width="50" d="M 11160,8691 L 11668,8690"/>
+       <path fill="none" stroke="rgb(0,0,0)" stroke-width="50" d="M 12176,8690 L 12684,8689"/>
+       <path fill="none" stroke="rgb(0,0,0)" stroke-width="50" d="M 13192,8689 L 13700,8688"/>
+       <path fill="none" stroke="rgb(0,0,0)" stroke-width="50" d="M 14208,8688 L 14716,8687"/>
+       <path fill="none" stroke="rgb(0,0,0)" stroke-width="50" d="M 15224,8687 L 15732,8686"/>
+       <path fill="none" stroke="rgb(0,0,0)" stroke-width="50" d="M 16240,8686 L 16748,8685"/>
+       <path fill="none" stroke="rgb(0,0,0)" stroke-width="50" d="M 17256,8685 L 17764,8684"/>
+       <path fill="none" stroke="rgb(0,0,0)" stroke-width="50" d="M 18272,8684 L 18780,8683"/>
+       <path fill="none" stroke="rgb(0,0,0)" stroke-width="50" d="M 19288,8683 L 19796,8683"/>
+       <path fill="none" stroke="rgb(0,0,0)" stroke-width="50" d="M 20304,8682 L 20812,8682"/>
+       <path fill="none" stroke="rgb(0,0,0)" stroke-width="50" d="M 21320,8681 L 21828,8681"/>
+       <path fill="none" stroke="rgb(0,0,0)" stroke-width="50" d="M 22336,8680 L 22844,8680"/>
+       <path fill="none" stroke="rgb(0,0,0)" stroke-width="50" d="M 23352,8679 L 23860,8679"/>
+       <path fill="none" stroke="rgb(0,0,0)" stroke-width="50" d="M 24368,8678 L 24876,8678"/>
+       <path fill="none" stroke="rgb(0,0,0)" stroke-width="50" d="M 25384,8677 L 25892,8677"/>
+       <path fill="none" stroke="rgb(0,0,0)" stroke-width="50" d="M 26400,8676 L 26908,8676"/>
+       <path fill="none" stroke="rgb(0,0,0)" stroke-width="50" d="M 27416,8675 L 27900,8675"/>
+      </g>
+     </g>
+     <g class="com.sun.star.drawing.TextShape">
+      <g id="id30">
+       <text class="TextShape"><tspan class="TextParagraph" font-family="Arial, sans-serif" font-size="635px" font-weight="700"><tspan class="TextPosition" x="9650" y="9701"><tspan fill="rgb(0,0,0)" stroke="none">Only needed if runtime insufficient</tspan></tspan></tspan></text>
+      </g>
+     </g>
+     <g class="com.sun.star.drawing.TextShape">
+      <g id="id31">
+       <text class="TextShape"><tspan class="TextParagraph" font-family="Arial, sans-serif" font-size="635px" font-weight="400"><tspan class="TextPosition" x="15935" y="16639"><tspan fill="rgb(0,0,0)" stroke="none">???</tspan></tspan></tspan></text>
+      </g>
+     </g>
+     <g class="com.sun.star.drawing.TextShape">
+      <g id="id32">
+       <text class="TextShape"><tspan class="TextParagraph" font-family="Arial, sans-serif" font-size="635px" font-weight="400"><tspan class="TextPosition" x="11535" y="16601"><tspan fill="rgb(0,0,0)" stroke="none">???</tspan></tspan></tspan></text>
+      </g>
+     </g>
+     <g class="com.sun.star.drawing.LineShape">
+      <g id="id33">
+       <path fill="none" stroke="rgb(0,0,0)" stroke-width="50" d="M 1000,14300 L 1508,14300"/>
+       <path fill="none" stroke="rgb(0,0,0)" stroke-width="50" d="M 2016,14299 L 2524,14299"/>
+       <path fill="none" stroke="rgb(0,0,0)" stroke-width="50" d="M 3032,14298 L 3540,14298"/>
+       <path fill="none" stroke="rgb(0,0,0)" stroke-width="50" d="M 4048,14297 L 4556,14297"/>
+       <path fill="none" stroke="rgb(0,0,0)" stroke-width="50" d="M 5064,14296 L 5572,14296"/>
+       <path fill="none" stroke="rgb(0,0,0)" stroke-width="50" d="M 6080,14295 L 6588,14295"/>
+       <path fill="none" stroke="rgb(0,0,0)" stroke-width="50" d="M 7096,14294 L 7604,14294"/>
+       <path fill="none" stroke="rgb(0,0,0)" stroke-width="50" d="M 8112,14293 L 8620,14293"/>
+       <path fill="none" stroke="rgb(0,0,0)" stroke-width="50" d="M 9128,14292 L 9636,14292"/>
+       <path fill="none" stroke="rgb(0,0,0)" stroke-width="50" d="M 10144,14292 L 10652,14291"/>
+       <path fill="none" stroke="rgb(0,0,0)" stroke-width="50" d="M 11160,14291 L 11668,14290"/>
+       <path fill="none" stroke="rgb(0,0,0)" stroke-width="50" d="M 12176,14290 L 12684,14289"/>
+       <path fill="none" stroke="rgb(0,0,0)" stroke-width="50" d="M 13192,14289 L 13700,14288"/>
+       <path fill="none" stroke="rgb(0,0,0)" stroke-width="50" d="M 14208,14288 L 14716,14287"/>
+       <path fill="none" stroke="rgb(0,0,0)" stroke-width="50" d="M 15224,14287 L 15732,14286"/>
+       <path fill="none" stroke="rgb(0,0,0)" stroke-width="50" d="M 16240,14286 L 16748,14285"/>
+       <path fill="none" stroke="rgb(0,0,0)" stroke-width="50" d="M 17256,14285 L 17764,14284"/>
+       <path fill="none" stroke="rgb(0,0,0)" stroke-width="50" d="M 18272,14284 L 18780,14283"/>
+       <path fill="none" stroke="rgb(0,0,0)" stroke-width="50" d="M 19288,14283 L 19796,14283"/>
+       <path fill="none" stroke="rgb(0,0,0)" stroke-width="50" d="M 20304,14282 L 20812,14282"/>
+       <path fill="none" stroke="rgb(0,0,0)" stroke-width="50" d="M 21320,14281 L 21828,14281"/>
+       <path fill="none" stroke="rgb(0,0,0)" stroke-width="50" d="M 22336,14280 L 22844,14280"/>
+       <path fill="none" stroke="rgb(0,0,0)" stroke-width="50" d="M 23352,14279 L 23860,14279"/>
+       <path fill="none" stroke="rgb(0,0,0)" stroke-width="50" d="M 24368,14278 L 24876,14278"/>
+       <path fill="none" stroke="rgb(0,0,0)" stroke-width="50" d="M 25384,14277 L 25892,14277"/>
+       <path fill="none" stroke="rgb(0,0,0)" stroke-width="50" d="M 26400,14276 L 26908,14276"/>
+       <path fill="none" stroke="rgb(0,0,0)" stroke-width="50" d="M 27416,14275 L 27900,14275"/>
+      </g>
+     </g>
+     <g class="com.sun.star.drawing.CustomShape">
+      <g id="id34">
+       <path fill="none" stroke="rgb(0,0,0)" stroke-width="60" d="M 1000,2200 L 6406,2200 6406,2848 10915,2848 10915,2619 11901,3000 10915,3381 10915,3152 6406,3152 6406,3800 1000,3800 1000,2200 Z"/>
+      </g>
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>

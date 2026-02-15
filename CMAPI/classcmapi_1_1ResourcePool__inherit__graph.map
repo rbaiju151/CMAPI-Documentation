@@ -1,0 +1,8 @@
+<map id="ResourcePool" name="ResourcePool">
+<area shape="rect" id="node1" title="ResourcePool base class." alt="" coords="5,111,109,138"/>
+<area shape="rect" id="node2" href="$classcmapi_1_1StaticConfigResourcePool.html" title="A ResourcePool specialization." alt="" coords="157,111,333,138"/>
+<area shape="rect" id="node3" href="$classcmapi_1_1StaticConfigResourcePoolCM4SL.html" title="Implementation of StaticConfigResourcePool yielding CarMaker for Simulink (CM4SL) application objects..." alt="" coords="381,5,557,47"/>
+<area shape="rect" id="node4" href="$classcmapi_1_1StaticConfigResourcePoolCarMaker.html" title="Implementation of StaticConfigResourcePool yielding CarMaker application objects." alt="" coords="381,71,557,112"/>
+<area shape="rect" id="node5" href="$classcmapi_1_1StaticConfigResourcePoolGPUSensor.html" title="Implementation of StaticConfigResourcePool yielding GPUSensor application objects." alt="" coords="381,136,557,177"/>
+<area shape="rect" id="node6" href="$classcmapi_1_1StaticConfigResourcePoolGPUSensorNX.html" title=" " alt="" coords="381,201,557,243"/>
+</map>

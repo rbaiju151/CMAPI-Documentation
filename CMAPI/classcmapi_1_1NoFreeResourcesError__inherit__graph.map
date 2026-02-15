@@ -1,0 +1,4 @@
+<map id="NoFreeResourcesError" name="NoFreeResourcesError">
+<area shape="rect" id="node1" title="Indicates that a ResourcePool could not satisfy a resource request at the moment." alt="" coords="5,80,161,107"/>
+<area shape="rect" id="node2" title=" " alt="" coords="58,5,109,32"/>
+</map>

@@ -1,0 +1,6 @@
+<map id="QuantityCondition" name="QuantityCondition">
+<area shape="rect" id="node1" title="A SimCondition defined over quantity values." alt="" coords="56,155,183,181"/>
+<area shape="rect" id="node2" href="$classcmapi_1_1SimCondition.html" title="Base class for all conditions defined over the CarMaker simulation process." alt="" coords="5,80,105,107"/>
+<area shape="rect" id="node3" title=" " alt="" coords="129,80,241,107"/>
+<area shape="rect" id="node4" title=" " alt="" coords="147,5,222,32"/>
+</map>

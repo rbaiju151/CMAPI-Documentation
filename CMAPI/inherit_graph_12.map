@@ -1,0 +1,11 @@
+<map id="Graphical Class Hierarchy" name="Graphical Class Hierarchy">
+<area shape="rect" id="node1" title=" " alt="" coords="5,199,56,225"/>
+<area shape="rect" id="node2" href="$classcmapi_1_1NoFreeResourcesError.html" title="Indicates that a ResourcePool could not satisfy a resource request at the moment." alt="" coords="125,5,281,32"/>
+<area shape="rect" id="node3" href="$classcmapi_1_1NotYetImplementedError.html" title="Indicates that the throwing object has not implemented the required method." alt="" coords="121,56,286,83"/>
+<area shape="rect" id="node4" href="$classcmapi_1_1ParametrizationValidationError.html" title="Indicates that a Parametrization contains data which does not comply with potential constraints." alt="" coords="119,107,288,149"/>
+<area shape="rect" id="node5" href="$classcmapi_1_1SchedulingImpossibleError.html" title="Indicates that a ResourcePool can never satisfy a resource request, because it exceeds the limit of a..." alt="" coords="115,173,292,200"/>
+<area shape="rect" id="node6" href="$classcmapi_1_1SimControlNotConnectedError.html" title="Raised by SimControlInteractive, if a simulation is started without an active ApoConnection." alt="" coords="104,224,303,251"/>
+<area shape="rect" id="node7" href="$classcmapi_1_1SimulationError.html" title="Indicates that an error occurred during a CarMaker simulation process." alt="" coords="148,275,259,301"/>
+<area shape="rect" id="node8" href="$classcmapi_1_1StartupError.html" title="Indicates an error during startup of runtime applications." alt="" coords="157,325,249,352"/>
+<area shape="rect" id="node9" href="$classcmapi_1_1UnknownParameterException.html" title="Indicates that a non&#45;existing Parameter has been accessed in a Parametrization object." alt="" coords="106,376,301,403"/>
+</map>

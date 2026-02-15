@@ -1,0 +1,4 @@
+<map id="ApoServer" name="ApoServer">
+<area shape="rect" id="node1" title="An APO server running somewhere in the local network." alt="" coords="5,5,88,32"/>
+<area shape="rect" id="node2" href="$classcmapi_1_1CarMaker.html" title="Serves as a frontend for a CarMaker process." alt="" coords="7,80,86,107"/>
+</map>

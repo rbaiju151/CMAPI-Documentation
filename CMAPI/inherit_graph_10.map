@@ -1,0 +1,9 @@
+<map id="Graphical Class Hierarchy" name="Graphical Class Hierarchy">
+<area shape="rect" id="node1" title=" " alt="" coords="5,132,56,159"/>
+<area shape="rect" id="node2" href="$classcmapi_1_1FileNotFoundException.html" title="Indicates that a file could not be found for a given path." alt="" coords="120,5,279,32"/>
+<area shape="rect" id="node3" href="$classcmapi_1_1HostNotReachableError.html" title="Indicates that an application host is not reachable." alt="" coords="119,56,280,83"/>
+<area shape="rect" id="node4" href="$classcmapi_1_1IncompleteConfigurationError.html" title="Indicates that an action could not be completed, due to its dependence on incomplete data." alt="" coords="104,107,295,133"/>
+<area shape="rect" id="node5" href="$classcmapi_1_1InvalidConfigurationError.html" title="Indicates that there are errors in the current configuration of the throwing object." alt="" coords="117,157,282,184"/>
+<area shape="rect" id="node6" href="$classcmapi_1_1InvalidParameterException.html" title="Indicates that a parameter of wrong type has been passed to the throwing method." alt="" coords="110,208,289,235"/>
+<area shape="rect" id="node7" href="$classcmapi_1_1InvalidStateError.html" title="Indicates that a method of a stateful object was called in the wrong object state." alt="" coords="140,259,259,285"/>
+</map>

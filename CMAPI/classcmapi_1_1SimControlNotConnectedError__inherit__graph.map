@@ -1,0 +1,4 @@
+<map id="SimControlNotConnectedError" name="SimControlNotConnectedError">
+<area shape="rect" id="node1" title="Raised by SimControlInteractive, if a simulation is started without an active ApoConnection." alt="" coords="5,80,204,107"/>
+<area shape="rect" id="node2" title=" " alt="" coords="79,5,130,32"/>
+</map>

@@ -1,0 +1,8 @@
+<map id="Parametrization" name="Parametrization">
+<area shape="rect" id="node1" title="A collection of related Parameters." alt="" coords="205,5,319,32"/>
+<area shape="rect" id="node2" href="$classcmapi_1_1GPUConfig.html" title="Corresponds to a GPU configuration Info File exported by the CarMaker GUI." alt="" coords="5,80,95,107"/>
+<area shape="rect" id="node3" href="$classcmapi_1_1OutputQuantities.html" title="Specialization of Parametrization which allows to easily set up an output quantities Info File." alt="" coords="119,80,239,107"/>
+<area shape="rect" id="node4" href="$classcmapi_1_1TestRunParametrization.html" title="Specialized Parametrization containing parameters of a CarMaker Test Run." alt="" coords="263,80,426,107"/>
+<area shape="rect" id="node5" href="$classcmapi_1_1VehicleParametrization.html" title="Specialization of Parametrization, containing Vehicle related parameters." alt="" coords="451,80,607,107"/>
+<area shape="rect" id="node6" href="$classcmapi_1_1TrailerParametrization.html" title="Specialization of Parametrization, containing Trailer related parameters." alt="" coords="454,155,603,181"/>
+</map>

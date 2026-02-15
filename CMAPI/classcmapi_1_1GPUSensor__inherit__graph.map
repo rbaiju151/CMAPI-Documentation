@@ -1,0 +1,4 @@
+<map id="GPUSensor" name="GPUSensor">
+<area shape="rect" id="node1" title="Serves as a frontend for IPGMovie started as GPU Sensor process." alt="" coords="5,80,97,107"/>
+<area shape="rect" id="node2" href="$classcmapi_1_1Application.html" title="Application serves as a base class for applications from the CarMaker Runtime Environment and as a fr..." alt="" coords="8,5,95,32"/>
+</map>

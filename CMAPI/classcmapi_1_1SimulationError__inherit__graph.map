@@ -1,0 +1,4 @@
+<map id="SimulationError" name="SimulationError">
+<area shape="rect" id="node1" title="Indicates that an error occurred during a CarMaker simulation process." alt="" coords="5,80,116,107"/>
+<area shape="rect" id="node2" title=" " alt="" coords="35,5,86,32"/>
+</map>

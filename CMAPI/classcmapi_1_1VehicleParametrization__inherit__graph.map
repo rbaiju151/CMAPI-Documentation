@@ -1,0 +1,5 @@
+<map id="VehicleParametrization" name="VehicleParametrization">
+<area shape="rect" id="node1" title="Specialization of Parametrization, containing Vehicle related parameters." alt="" coords="5,80,161,107"/>
+<area shape="rect" id="node3" href="$classcmapi_1_1TrailerParametrization.html" title="Specialization of Parametrization, containing Trailer related parameters." alt="" coords="9,155,158,181"/>
+<area shape="rect" id="node2" href="$classcmapi_1_1Parametrization.html" title="A collection of related Parameters." alt="" coords="27,5,140,32"/>
+</map>

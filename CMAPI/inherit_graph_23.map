@@ -1,0 +1,6 @@
+<map id="Graphical Class Hierarchy" name="Graphical Class Hierarchy">
+<area shape="rect" id="node1" href="$classcmapi_1_1SimCondition.html" title="Base class for all conditions defined over the CarMaker simulation process." alt="" coords="5,56,105,83"/>
+<area shape="rect" id="node2" href="$classcmapi_1_1QuantityCondition.html" title="A SimCondition defined over quantity values." alt="" coords="155,5,282,32"/>
+<area shape="rect" id="node3" href="$classcmapi_1_1RTExprCondition.html" title="A SimCondition defined by a real time expression, which is evaluated each cycle inside the simulation..." alt="" coords="157,56,280,83"/>
+<area shape="rect" id="node4" href="$classcmapi_1_1SimStateCondition.html" title="A SimCondition defined over a ConditionSimState value, which can be idle, running,..." alt="" coords="153,107,284,133"/>
+</map>

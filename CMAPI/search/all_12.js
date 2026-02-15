@@ -1,0 +1,25 @@
+var searchData=
+[
+  ['read_5ffrom_5finfofile_197',['read_from_infofile',['../classcmapi_1_1Parametrization_a6f737b3772cb0fef915a0540a660cc75.html#a6f737b3772cb0fef915a0540a660cc75',1,'cmapi::Parametrization']]],
+  ['release_20cmapi_201_2e0_20_26rarr_3b_20release_20cmapi_201_2e1_198',['Release CMAPI 1.0 &amp;rarr; Release CMAPI 1.1',['../Changes99.html',1,'NameChange']]],
+  ['release_5fresource_199',['release_resource',['../classcmapi_1_1ResourcePool_a08e9a6ee6906b4e1d2fab2c75cdebb62.html#a08e9a6ee6906b4e1d2fab2c75cdebb62',1,'cmapi.ResourcePool.release_resource()'],['../classcmapi_1_1StaticConfigResourcePool_a08e9a6ee6906b4e1d2fab2c75cdebb62.html#a08e9a6ee6906b4e1d2fab2c75cdebb62',1,'cmapi.StaticConfigResourcePool.release_resource()']]],
+  ['remote_5flog_200',['remote_log',['../classcmapi_1_1SimIO_a96216c0bea994732c52c4de9dd0d0d3d.html#a96216c0bea994732c52c4de9dd0d0d3d',1,'cmapi::SimIO']]],
+  ['remove_5fall_5fquantities_201',['remove_all_quantities',['../classcmapi_1_1OutputQuantities.html#ad388cecf0ea4cb69fed59d1cc803a734',1,'cmapi::OutputQuantities']]],
+  ['remove_5fquantities_202',['remove_quantities',['../classcmapi_1_1OutputQuantities_a4567fd08cb1be60c19d5452bd9112641.html#a4567fd08cb1be60c19d5452bd9112641',1,'cmapi::OutputQuantities']]],
+  ['remove_5fquantity_203',['remove_quantity',['../classcmapi_1_1ApoSubscription_afed707ae3a2e0ae6f83a4823b8426437.html#afed707ae3a2e0ae6f83a4823b8426437',1,'cmapi::ApoSubscription']]],
+  ['remove_5fsubscription_204',['remove_subscription',['../classcmapi_1_1SimControlInteractive_a46fc9dd24d8d20db15bb361ce7f283ea.html#a46fc9dd24d8d20db15bb361ce7f283ea',1,'cmapi::SimControlInteractive']]],
+  ['request_5fresource_205',['request_resource',['../classcmapi_1_1StaticConfigResourcePoolGPUSensor_a22c523e9f2585d75cd76097c00606cf2.html#a22c523e9f2585d75cd76097c00606cf2',1,'cmapi.StaticConfigResourcePoolGPUSensor.request_resource()'],['../classcmapi_1_1StaticConfigResourcePoolGPUSensorNX_a22c523e9f2585d75cd76097c00606cf2.html#a22c523e9f2585d75cd76097c00606cf2',1,'cmapi.StaticConfigResourcePoolGPUSensorNX.request_resource()'],['../classcmapi_1_1StaticConfigResourcePool_a22c523e9f2585d75cd76097c00606cf2.html#a22c523e9f2585d75cd76097c00606cf2',1,'cmapi.StaticConfigResourcePool.request_resource()'],['../classcmapi_1_1ResourcePool_a22c523e9f2585d75cd76097c00606cf2.html#a22c523e9f2585d75cd76097c00606cf2',1,'cmapi.ResourcePool.request_resource()']]],
+  ['reset_206',['reset',['../classcmapi_1_1SimCondition_a51829b63adb24ac48d350dee60181002.html#a51829b63adb24ac48d350dee60181002',1,'cmapi.SimCondition.reset()'],['../classcmapi_1_1Variation_a51829b63adb24ac48d350dee60181002.html#a51829b63adb24ac48d350dee60181002',1,'cmapi.Variation.reset()']]],
+  ['resource_207',['resource',['../classcmapi_1_1ResourceDescription.html#ab00e7685de21356f97a42d26fe8e9817',1,'cmapi::ResourceDescription']]],
+  ['resourcedescription_208',['ResourceDescription',['../classcmapi_1_1ResourceDescription.html',1,'cmapi']]],
+  ['resourcepool_209',['ResourcePool',['../classcmapi_1_1ResourcePool.html',1,'cmapi']]],
+  ['resourcetype_210',['ResourceType',['../classcmapi_1_1ResourceType.html',1,'cmapi']]],
+  ['resume_5fsim_211',['resume_sim',['../classcmapi_1_1SimControlInteractive.html#a890f7d9a431d656e50e09ab69d109a31',1,'cmapi::SimControlInteractive']]],
+  ['road_212',['Road',['../classcmapi_1_1Category.html#ac8f90f594aac5cd955e78da8e2e2c28d',1,'cmapi::Category']]],
+  ['rtexprcondition_213',['RTExprCondition',['../classcmapi_1_1RTExprCondition.html',1,'cmapi']]],
+  ['run_5fmain_5ftask_214',['run_main_task',['../classcmapi_1_1Task_ac32a8b9d72620019979d1b4e5ca8a590.html#ac32a8b9d72620019979d1b4e5ca8a590',1,'cmapi::Task']]],
+  ['run_5ftask_5fbg_215',['run_task_bg',['../classcmapi_1_1Task_a41da186289da48bd1fe0c45c22a0122e.html#a41da186289da48bd1fe0c45c22a0122e',1,'cmapi::Task']]],
+  ['run_5fvariation_216',['run_variation',['../classcmapi_1_1VariationExecutionPolicy_a3751673601d4094e8cc07aa41166d745.html#a3751673601d4094e8cc07aa41166d745',1,'cmapi.VariationExecutionPolicy.run_variation()'],['../classcmapi_1_1VariationExecutionPolicyInteractive_a3751673601d4094e8cc07aa41166d745.html#a3751673601d4094e8cc07aa41166d745',1,'cmapi.VariationExecutionPolicyInteractive.run_variation()'],['../classcmapi_1_1VariationExecutionPolicyBatch_a3751673601d4094e8cc07aa41166d745.html#a3751673601d4094e8cc07aa41166d745',1,'cmapi.VariationExecutionPolicyBatch.run_variation()']]],
+  ['running_217',['running',['../classcmapi_1_1ConditionSimState.html#a1a015fe02c9cea18a5cf62656e257c97',1,'cmapi.ConditionSimState.running()'],['../classcmapi_1_1ExecutionState.html#a1a015fe02c9cea18a5cf62656e257c97',1,'cmapi.ExecutionState.running()']]],
+  ['runtime_218',['Runtime',['../classcmapi_1_1Runtime.html',1,'cmapi']]]
+];

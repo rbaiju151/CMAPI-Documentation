@@ -1,0 +1,8 @@
+<map id="Graphical Class Hierarchy" name="Graphical Class Hierarchy">
+<area shape="rect" id="node1" href="$classcmapi_1_1Parametrization.html" title="A collection of related Parameters." alt="" coords="5,81,119,108"/>
+<area shape="rect" id="node2" href="$classcmapi_1_1GPUConfig.html" title="Corresponds to a GPU configuration Info File exported by the CarMaker GUI." alt="" coords="203,5,293,32"/>
+<area shape="rect" id="node3" href="$classcmapi_1_1OutputQuantities.html" title="Specialization of Parametrization which allows to easily set up an output quantities Info File." alt="" coords="188,56,308,83"/>
+<area shape="rect" id="node4" href="$classcmapi_1_1TestRunParametrization.html" title="Specialized Parametrization containing parameters of a CarMaker Test Run." alt="" coords="167,107,329,133"/>
+<area shape="rect" id="node5" href="$classcmapi_1_1VehicleParametrization.html" title="Specialization of Parametrization, containing Vehicle related parameters." alt="" coords="170,157,326,184"/>
+<area shape="rect" id="node6" href="$classcmapi_1_1TrailerParametrization.html" title="Specialization of Parametrization, containing Trailer related parameters." alt="" coords="377,157,527,184"/>
+</map>

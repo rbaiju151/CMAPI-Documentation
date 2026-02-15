@@ -1,0 +1,4 @@
+<map id="SimControlInteractive" name="SimControlInteractive">
+<area shape="rect" id="node1" title="A SimControl implementation using a background ApoConnection to communicate with the simulation progr..." alt="" coords="5,80,153,107"/>
+<area shape="rect" id="node2" href="$classcmapi_1_1SimControl.html" title="SimControl provides the basic interface to a CarMaker simulation process." alt="" coords="36,5,123,32"/>
+</map>
